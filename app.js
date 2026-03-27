@@ -8,7 +8,7 @@
 // ── CONFIGURATION ───────────────────────────────────────────────
 // Replace these values with your actual details before going live.
 const OPERION = {
-  BASE_URL: 'https://nonrhymed-elmer-chrysocarpous.ngrok-free.dev',
+  BASE_URL: 'https://nonrhymed-elmer-chrysocarpous.ngrok-free.dev/wehook/operion/demo-request',
   SECRET: 'Operion-2026',
 
   PATHS: {
